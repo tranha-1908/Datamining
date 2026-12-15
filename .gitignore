@@ -1,0 +1,88 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+credentials.*
+secrets.*
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editor / operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# API caches, request logs, and run outputs
+**/cache/
+**/*cache*.json
+**/*cache*.jsonl
+*.log
+*.jsonl
+**/raw_logs/
+**/raw_logs_*/
+**/logs_extended/
+**/results/
+**/results_*/
+
+# Collected / derived datasets (not suitable for source control)
+/stock_dataset_pipeline/dataset/
+/stock_dataset_pipeline/final_dataset_balanced/
+/Kiểm nghiệm/sample/
+/Kiểm nghiệm/run 1000/samples_1000/
+/Kiểm nghiệm/run 1000/samples_dev/
+/Kiểm nghiệm/src/data/
+/Kiểm nghiệm/src/results*.json
+/Kiểm nghiệm/run 1000/*.json
+/Kiểm nghiệm/run 1000/*.jsonl
+/Kiểm nghiệm/run 1000/*.txt
+/Kiểm nghiệm/ketquaoutput/results/
+/Kiểm nghiệm/ketquaoutput/results_extended/
+/Kiểm nghiệm/ketquaoutput/results_presentation/
+/Kiểm nghiệm/ketquaoutput/logs_extended/
+**/sample_*.json
+**/all_results*.json
+
+# Large source PDFs and generated office artifacts
+*.pdf
+*.pptx
+*.xlsx
+*.xls
+*.tmp
+*.bak
+
+# Draft/source documents are kept locally; retain the final group report only
+*.docx
+!/Bao_cao_tong_ket_nhom_LLMFactor.docx
+
+# Local presentation/build/render working directories
+/.llmfactor_build/
+/.pptx-work/
+/render_report/
+/render_report_*/
+/render_*/
+/output/
+/Slides/
+/illustrations/
+/illustrations_montage.png

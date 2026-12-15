@@ -1,0 +1,21 @@
+{
+  "Technology": [
+    "NVDA", "AMD", "MSFT", "AAPL", "GOOG",
+    "META", "INTC", "QCOM", "CRM", "AVGO", "ORCL"
+  ],
+  "Financials": [
+    "JPM", "BAC", "GS", "MS",
+    "WFC", "C", "V", "MA", "AXP"
+  ],
+  "Energy_Industrial": [
+    "XOM", "CVX", "CAT", "GE",
+    "COP", "SLB", "BA", "HON", "UNP"
+  ],
+  "Consumer_Retail": [
+    "AMZN", "WMT", "TSLA",
+    "COST", "HD", "MCD", "NKE", "KO", "PEP"
+  ],
+  "Healthcare": [
+    "LLY", "JNJ", "PFE", "ABBV", "MRK"
+  ]
+}
